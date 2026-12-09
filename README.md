@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Manas Garg 👋
 
-<!--
-**manasgarg19/manasgarg19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | React.js | Next.js | TypeScript
 
-Here are some ideas to get you started:
+I'm a Full Stack Developer with 4 years of professional experience building modern, scalable and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tech Stack
+
+- **Frontend:** React.js, Next.js, JavaScript, TypeScript, HTML5, CSS3
+- **UI:** Material UI, Tailwind CSS
+- **State Management:** Redux, Redux Saga
+- **Backend:** Node.js, REST APIs
+- **Tools:** Git, GitHub, VS Code
+
+### 💼 What I Do
+
+- Build responsive and scalable web applications.
+- Develop reusable components and maintainable architectures.
+- Integrate REST APIs and third-party services.
+- Focus on performance, accessibility and clean code.
+
+### 🌐 Connect With Me
+
+- Portfolio: https://manas.netlify.app
+- LinkedIn: www.linkedin.com/in/manas-garg-83196b214
+- GitHub: 
+
+### 📩 Open to Opportunities
+
+I'm currently exploring Frontend and Full Stack Developer opportunities.
+
+Feel free to connect with me!
