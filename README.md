@@ -23,7 +23,7 @@ I'm a Full Stack Developer with 4 years of professional experience building mode
 
 - Portfolio: https://manas.netlify.app
 - LinkedIn: www.linkedin.com/in/manas-garg-83196b214
-- GitHub: 
+- GitHub: https://github.com/manasgarg19
 
 ### 📩 Open to Opportunities
 
